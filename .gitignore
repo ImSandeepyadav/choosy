@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# env (keep examples)
+.env
+.env.*
+!.env.example
+
+# build / tooling output
+.expo/
+dist/
+/tmp/
+
+# python
+__pycache__/
+.venv/
+
+# supabase
+supabase/.temp/
+
+# os
+.DS_Store
